@@ -1,0 +1,27 @@
+{
+  "name": "backend-master-100x",
+  "description": "Backend engineering skills for Claude Code",
+  "owner": {
+    "name": "Sandeep Singh"
+  },
+  "plugins": [
+    {
+      "name": "backend-engineering",
+      "source": "./plugins/backend-engineering",
+      "description": "Design, implement, review, optimize and validate backend services, APIs, databases, distributed systems, queues, schedulers and infrastructure.",
+      "author": {
+        "name": "Sandeep Singh"
+      },
+      "category": "development"
+    },
+    {
+      "name": "system-design-validation",
+      "source": "./plugins/system-design-validation",
+      "description": "Validate and benchmark backend architectures, distributed systems, APIs, databases, queues, GPU schedulers and infrastructure.",
+      "author": {
+        "name": "Sandeep Singh"
+      },
+      "category": "development"
+    }
+  ]
+}

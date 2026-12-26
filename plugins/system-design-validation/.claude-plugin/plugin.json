@@ -1,0 +1,8 @@
+{
+  "name": "system-design-validation",
+  "description": "Validate and benchmark backend architectures, distributed systems, APIs, databases, queues, GPU schedulers and infrastructure.",
+  "author": {
+    "name": "Sandeep Singh"
+  },
+  "repository": "https://github.com/sandy088/backend-master-100x-"
+}

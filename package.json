@@ -1,0 +1,14 @@
+{
+  "name": "backend-master-100x",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && python3 -m http.server 4173 --bind 127.0.0.1 -d dist"
+  },
+  "devDependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
+    "fflate": "^0.8.4",
+    "marked": "^18.4.4"
+  }
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: System Design Validation
+  short_description: Prove capacity, correctness and resilience
+  default_prompt: Use $system-design-validation to benchmark my backend, find bottlenecks
+    and validate failure recovery.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
