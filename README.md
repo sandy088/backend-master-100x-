@@ -29,6 +29,10 @@ People can then install from inside Claude Code:
 
 ## Anthropic's directory
 
-Set `license` in `site.config.json` to an SPDX id such as `MIT` and build. Check a plugin with `claude plugin validate ./plugins/<name> --profile directory`, then submit it at https://claude.ai/directory/manage. Submitting needs a paid claude.ai plan.
+Check a plugin with `claude plugin validate ./plugins/<name> --profile directory`, then submit it at https://claude.ai/directory/manage. Submitting needs a paid claude.ai plan.
 
 The validator warns that no `version` is set. That is deliberate: without one, every commit reaches people as an update.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).

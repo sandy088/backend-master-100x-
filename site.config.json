@@ -2,7 +2,7 @@
   "name": "backend-master-100x",
   "marketplace": "backend-master-100x",
   "owner": "Sandeep Singh",
-  "license": "",
+  "license": "MIT",
   "repo": "sandy088/backend-master-100x-",
   "url": "https://backend-master-100x.vercel.app"
 }

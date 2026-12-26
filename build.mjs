@@ -116,7 +116,7 @@ const page = (title, desc, url, main) => `<!DOCTYPE html>
 <main id="main" class="wrap">
 ${main}
 </main>
-<footer><div class="wrap"><p>Token counts are estimates at 4 bytes per token. Skills run with your permissions, so read one before you install it</p><p>Not affiliated with Anthropic</p></div></footer>
+<footer><div class="wrap"><p>Token counts are estimates at 4 bytes per token. Skills run with your permissions, so read one before you install it</p><p>${cfg.license ? `${cfg.repo ? `<a href="https://github.com/${esc(cfg.repo)}/blob/main/LICENSE">${esc(cfg.license)} licence</a>` : `${esc(cfg.license)} licence`}. ` : ''}Not affiliated with Anthropic</p></div></footer>
 <p class="sr" role="status"></p>
 <script type="module">${js}</script>
 </body>
