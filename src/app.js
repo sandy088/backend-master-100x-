@@ -1,32 +1,20 @@
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 // Commands follow whatever host serves the page, so previews and custom domains just work.
-for (const el of document.querySelectorAll('[data-origin]')) el.textContent = location.origin;
-const live = document.querySelector('[role=status]');
-for (const b of document.querySelectorAll('.cmd button')) {
+for (const el of $$('[data-origin]')) el.textContent = location.origin;
+const live = $('[role=status]');
+for (const b of $$('[data-copy]')) {
   b.hidden = false;
+  const word = b.lastElementChild, was = word.textContent;
   b.onclick = async () => {
-    const code = b.previousElementSibling;
+    const src = document.getElementById(b.dataset.copy);
     try {
-      await navigator.clipboard.writeText(code.textContent);
-      b.textContent = 'Copied'; b.classList.add('ok'); live.textContent = 'Command copied';
+      await navigator.clipboard.writeText(src.textContent);
+      b.classList.add('ok'); word.textContent = live.textContent = 'Copied';
     } catch {
-      getSelection().selectAllChildren(code);
-      b.textContent = 'Selected'; live.textContent = 'Copy was blocked. The command is selected, copy it from the keyboard';
+      getSelection().selectAllChildren(src);
+      word.textContent = 'Selected'; live.textContent = 'Copy was blocked. The text is selected, copy it from the keyboard';
     }
     clearTimeout(b.t);
-    b.t = setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); live.textContent = ''; }, 2000);
+    b.t = setTimeout(() => { b.classList.remove('ok'); word.textContent = was; live.textContent = ''; }, 1800);
   };
-}
-const q = document.querySelector('[name=q]');
-if (q) {
-  const rows = [...document.querySelectorAll('.row')];
-  const run = () => {
-    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    let n = 0;
-    for (const r of rows) n += !(r.hidden = !words.every(w => r.dataset.t.includes(w)));
-    live.textContent = document.querySelector('#none').textContent = n ? '' : 'No skill matches that. Try a broader word';
-    history.replaceState(null, '', q.value ? '?q=' + encodeURIComponent(q.value) : location.pathname);
-  };
-  q.value = new URLSearchParams(location.search).get('q') || '';
-  q.oninput = run;
-  if (q.value) run();
 }
