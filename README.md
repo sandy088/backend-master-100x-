@@ -7,7 +7,7 @@ A static site that lists Claude Code skills, and a Claude Code plugin marketplac
 1. Put the folder in `skills/<name>/`. It needs a `SKILL.md` whose `name` matches the folder.
 2. Run `npm run build`.
 
-The build creates the pages and downloads in `dist/`, plus `.claude-plugin/marketplace.json` and `plugins/`. Edit `skills/`, never `plugins/`. Commit both. A filter box appears on the home page from 6 skills up.
+The build creates the pages and downloads in `dist/`, plus `.claude-plugin/marketplace.json` and `plugins/`. Edit `skills/`, never `plugins/`. Commit both. To pick a skill's poster, add its colour and art (`flow` or `curves`) under `looks` in `site.config.json`; otherwise it gets a spare one. A filter box appears on the home page from 6 skills up.
 
 ## Preview
 

@@ -4,5 +4,9 @@
   "owner": "Sandeep Singh",
   "license": "MIT",
   "repo": "sandy088/backend-master-100x-",
-  "url": "https://backend-master-100x.vercel.app"
+  "url": "https://backend-master-100x.vercel.app",
+  "looks": {
+    "backend-engineering": ["#ff4b24", "flow"],
+    "system-design-validation": ["#bdd3fb", "curves"]
+  }
 }
